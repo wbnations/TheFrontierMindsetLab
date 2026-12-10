@@ -5,22 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Frontier Mindset Lab | Microsoft</title>
 <meta name="description" content="The Frontier Mindset Lab: expanding human capability in the age of AI. Preview v5 for the January campaign.">
-<style>
+<style>:root{--banner:url('assets/key-art/frml-key-art-banner.jpg');--wide:url('assets/key-art/frml-key-art-wide.jpg')}
 :root{
---indigo:#1A2397; --violet:#7B4FC4; --orchid:#A455B9; --rose:#DC6AA4; --peach:#FCC8AD;
---ink:#1b1b22; --body:#33333d; --muted:#5e5e6b; --line:#e3e2ea;
---warm:#f6f4f0; --lav:#f7f6fb; --white:#ffffff; --navy:#1A2397;
---grad:linear-gradient(90deg,var(--indigo),var(--violet) 40%,var(--rose) 72%,var(--peach));
+/* Microsoft core color palette, per Campaign Toolkit v3 (Dec 2026) */
+--magenta:#702573; --magenta-lt:#D59ED7; --red:#73262F; --red-lt:#FFB3BB; --orange-lt:#FFA38B;
+--warmwhite:#FFF8F3; --warmgray:#E8E6DF; --brownblack:#291817; --darkgray:#454142;
+--indigo:var(--magenta); --violet:var(--magenta);
+--ink:var(--brownblack); --body:var(--brownblack); --muted:var(--darkgray); --line:#E8E6DF;
+--warm:var(--warmwhite); --lav:#FBF3EF; --white:#ffffff; --navy:var(--magenta);
+/* gradient: progress visuals only, never a divider or decoration */
+--progress:linear-gradient(90deg,var(--magenta),var(--orange-lt));
 --radius:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--white);color:var(--body);font:16px/1.6 Inter,"Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--white);color:var(--body);font:16px/1.6 "Segoe Sans","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-inline-size:1120px;margin-inline:auto;padding-inline:48px}
 h1,h2,h3,h4{color:var(--indigo);margin:0;line-height:1.15;font-weight:600}
 p{margin:0}
-.eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--red)}
 .sr{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* Header */
 .site-head{position:sticky;inset-block-start:0;z-index:20;background:var(--white)}
@@ -30,42 +34,51 @@ p{margin:0}
 .ms i{display:grid;grid-template-columns:8px 8px;gap:1px}
 .ms i b{inline-size:8px;block-size:8px;display:block}
 .divider{inline-size:1px;block-size:22px;background:#bdbdc6}
-.brand{font-weight:600;color:var(--ink);font-size:15px;text-decoration:none;white-space:nowrap}
+.brand{font-weight:600;color:var(--magenta);font-size:16px;text-decoration:none;white-space:nowrap}
 .links{display:flex;gap:14px;font-size:12.5px;margin-inline-start:6px;white-space:nowrap;overflow:hidden;flex:1;min-inline-size:0}
 .links a{text-decoration:none;color:var(--ink)}
-.links a:hover{color:var(--violet)}
-.choose{margin-inline-start:auto;background:#111;color:#fff;border-radius:4px;padding:7px 12px;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
-.gradrule{block-size:3px;background:var(--grad)}
+.links a:hover{color:var(--magenta)}
+.choose{margin-inline-start:auto;background:var(--magenta);border-radius:999px!important;color:#fff;border-radius:4px;padding:7px 12px;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+.localnav{border-block:1px solid var(--line);background:var(--white)}
+.localnav .wrap{display:flex;align-items:center;gap:22px;padding-block:10px}
 .bar{background:var(--navy);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:10px 16px}
 .bar a{color:#fff;text-decoration:none}
 /* Bands */
 section{scroll-margin-block-start:120px}
 .band{padding-block:72px}
-.warm{background:radial-gradient(ellipse 45% 55% at 100% 0%,rgba(252,200,173,.55),transparent 70%),var(--warm)}
-.lav{background:radial-gradient(ellipse 50% 60% at 10% 0%,rgba(123,79,196,.08),transparent 70%),radial-gradient(ellipse 45% 50% at 95% 95%,rgba(252,200,173,.35),transparent 70%),var(--lav)}
+.warm{background:var(--warmwhite)}
+.lav{background:var(--lav)}
 .white{background:var(--white)}
 .h2{font-size:36px;letter-spacing:-.01em}
 .lede{font-size:16px;color:var(--body);max-inline-size:600px;margin-block-start:14px}
 .statement{font-size:22px;color:var(--indigo);font-weight:600;line-height:1.3}
 /* Hero */
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:42px;align-items:center;padding-block:72px 76px}
+.hero-art{position:relative;background:var(--warmwhite) center right/cover no-repeat;background-image:var(--banner);min-block-size:min(33.3vw,560px)}
+.hero{display:flex;align-items:center;min-block-size:min(33.3vw,560px);padding-block:56px}
+.hero .copy{max-inline-size:520px}
+.film{background:var(--warmwhite);padding-block:8px 72px}
+.film .poster{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:var(--warmwhite) center/cover no-repeat;background-image:var(--wide)}
+.film .panel{position:absolute;inset:auto auto 8% 6%;max-inline-size:46%;background:rgba(255,248,243,.94);border-radius:12px;padding:18px 22px}
+.film .panel h2{font-size:30px;margin-block-start:6px}
+.film .play{position:absolute;inset:50% auto auto 62%;translate:-50% -50%;inline-size:72px;block-size:72px;border-radius:50%;background:var(--magenta);box-shadow:0 8px 24px rgba(41,24,23,.25)}
+.film .play::after{content:"";position:absolute;inset:50% auto auto 54%;translate:-50% -50%;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff}
+.film .cap{margin-block-start:10px;font-size:12.5px;color:var(--muted)}
 .hero .eyebrow{display:flex;align-items:center;gap:8px;margin-block-end:12px}
-.mark{inline-size:18px;block-size:22px;border-radius:45% 55% 50% 50%;background:linear-gradient(160deg,var(--peach),var(--rose) 40%,var(--violet) 70%,var(--indigo));transform:rotate(18deg)}
-.display{font-size:50px;line-height:1.06;letter-spacing:-.02em;background:linear-gradient(90deg,var(--indigo) 20%,var(--violet) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.display{font-size:56px;line-height:1.06;letter-spacing:-.015em;color:var(--magenta);font-weight:600}
 .hero .lede{font-size:17px;margin-block-start:18px}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:24px}
 .btn{display:inline-flex;align-items:center;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid var(--indigo);color:var(--indigo);background:var(--white)}
 .btn.p{background:var(--indigo);color:#fff}
-.btn:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+.btn:hover{background:#5a1d5c;border-color:#5a1d5c;color:#fff}
 .btn.tbc{outline:1.5px dashed var(--indigo);outline-offset:3px}
-.textlink{display:inline-block;margin-block-start:16px;font-size:14px;font-weight:600;color:var(--violet);text-decoration:none}
+.textlink{display:inline-block;margin-block-start:16px;font-size:14px;font-weight:600;color:var(--magenta);text-decoration:none}
 .textlink:hover{text-decoration:underline}
 /* Asset placeholders */
-.ph{display:grid;place-content:center;text-align:center;gap:4px;border:1px dashed #cfcce0;border-radius:12px;color:var(--muted);font-size:12px;
-background:repeating-linear-gradient(135deg,rgba(26,35,151,.025) 0 10px,rgba(26,35,151,.06) 10px 11px),#eeedf5}
+.ph{display:grid;place-content:center;text-align:center;gap:4px;border:1px dashed #D9CFCB;border-radius:12px;color:var(--muted);font-size:12px;
+background:repeating-linear-gradient(135deg,rgba(112,37,115,.03) 0 10px,rgba(112,37,115,.07) 10px 11px),#F4EEEA}
 .ph strong{color:var(--indigo);font-size:13px;letter-spacing:.04em}
 .ph.play{position:relative}
-.ph.play::after{content:"";position:absolute;inset:50% auto auto 50%;translate:-50% -50%;inline-size:54px;block-size:54px;border-radius:50%;background:rgba(26,35,151,.85);
+.ph.play::after{content:"";position:absolute;inset:50% auto auto 50%;translate:-50% -50%;inline-size:54px;block-size:54px;border-radius:50%;background:rgba(112,37,115,.9);
 clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .ph.play::before{content:"";position:absolute;inset:50% auto auto 50%;translate:-35% -50%;z-index:1;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
 .ph.play .cap{position:absolute;inset:auto 0 14px 0}
@@ -77,11 +90,11 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .reframe{margin-block-start:34px;max-inline-size:760px}
 .reframe p{margin-block-start:12px;max-inline-size:620px;font-size:15px}
 .callout{margin-block-start:28px;padding:22px 26px;border-radius:var(--radius);background:var(--white);border:1px solid var(--line);max-inline-size:760px;position:relative;overflow:hidden}
-.callout::before{content:"";position:absolute;inset:0 auto 0 0;inline-size:4px;background:var(--grad)}
+.callout{border-inline-start:4px solid var(--magenta)}
 .callout .statement{font-size:20px}
 .fine{font-size:14px;color:var(--muted);max-inline-size:620px;margin-block-start:22px;padding-block-start:18px;border-block-start:1px solid var(--line)}
 /* Definition */
-.pill{display:inline-block;border:1px solid var(--violet);color:var(--violet);border-radius:999px;font-size:11px;font-weight:500;padding:2px 10px;vertical-align:middle;margin-inline-start:10px;letter-spacing:0}
+.pill{display:inline-block;border:1px solid var(--red);color:var(--red);border-radius:999px;font-size:11px;font-weight:500;padding:2px 10px;vertical-align:middle;margin-inline-start:10px;letter-spacing:0}
 .quote{border-inline-start:4px solid var(--indigo);padding-inline-start:20px;margin-block:26px 20px;max-inline-size:680px}
 .quote p{font-size:21px;color:var(--indigo);font-weight:600;line-height:1.35}
 .spine{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-block-start:40px}
@@ -93,7 +106,7 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .mindsets{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-block-start:34px}
 .mindset{border-block-start:1px solid #d9d7e2;padding-block-start:12px;display:flex;flex-direction:column}
 .mindset .ph{block-size:112px;margin-block-end:14px}
-.chap{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--violet)}
+.chap{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--red)}
 .mindset h3{font-size:17px;margin-block:4px 6px}
 .mindset blockquote{margin:0;font-style:italic;color:var(--indigo);font-size:13.5px;line-height:1.45}
 .mindset .look{font-size:13px;color:var(--muted);margin-block-start:10px}
@@ -105,22 +118,22 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .chooser a.on{background:var(--indigo);color:#fff}
 .paths{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:stretch}
 .card{background:var(--white);border:1px solid #d6d5de;border-radius:var(--radius);padding:26px 26px 28px;box-shadow:0 1px 2px rgba(20,20,40,.06)}
-.card .who{font-size:13px;font-weight:600;color:var(--violet)}
+.card .who{font-size:13px;font-weight:600;color:var(--red)}
 .card h3{font-size:24px;margin-block:10px 14px;line-height:1.22}
-.card.lead{border-color:var(--indigo);box-shadow:0 10px 30px rgba(26,35,151,.10)}
+.card.lead{border-color:var(--indigo);box-shadow:0 10px 30px rgba(112,37,115,.10)}
 .card.lead h3{font-size:28px}
-.feature-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--grad);color:#fff;border-radius:999px;padding:3px 10px;margin-inline-start:8px}
+.feature-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--red);color:var(--red);border-radius:999px;padding:2px 10px;margin-inline-start:8px}
 .try{margin-block-start:18px;padding-block-start:16px;border-block-start:1px solid var(--line)}
-.try h4{font-size:13px;color:var(--violet);margin-block-end:4px}
+.try h4{font-size:13px;color:var(--red);margin-block-end:4px}
 .moves{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
 .moves li{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;font-size:14.5px}
-.moves li span{display:grid;place-items:center;inline-size:24px;block-size:24px;border-radius:50%;background:#ecebf8;color:var(--indigo);font-size:12px;font-weight:700}
+.moves li span{display:grid;place-items:center;inline-size:24px;block-size:24px;border-radius:50%;background:transparent;color:var(--magenta);font-size:20px;font-weight:700}
 /* Offerings */
 .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-block-start:34px}
 .offer{display:flex;flex-direction:column;padding:22px 22px 24px}
 .offer .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.status{font-size:11px;font-weight:600;border-radius:999px;padding:3px 10px;background:#e4f4ec;color:#17694a;white-space:nowrap}
-.status.soon{background:#efeef3;color:#4b4b57}
+.status{font-size:11px;font-weight:600;border-radius:999px;padding:2px 10px;border:1px solid var(--red);color:var(--red);background:transparent;white-space:nowrap}
+.status.soon{border-color:var(--darkgray);color:var(--darkgray)}
 .offer h3{font-size:18px;margin-block:12px 8px}
 .offer p{font-size:14px;color:var(--muted)}
 .offer .btn{margin-block-start:auto;align-self:flex-start}
@@ -134,8 +147,11 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .sublabel{margin-block-start:44px}
 /* AMA */
 .premiere{display:grid;grid-template-columns:1.05fr 1fr;gap:42px;align-items:center}
-.premiere .ph{aspect-ratio:16/9}
-.datepill{display:inline-block;border:1px solid var(--violet);color:var(--violet);border-radius:999px;font-size:11.5px;font-weight:500;padding:3px 10px}
+.premiere .art{aspect-ratio:16/9;border-radius:12px;background:var(--warmwhite) center/cover no-repeat;background-image:var(--wide);position:relative}
+.premiere .art .panel{position:absolute;inset:auto auto 8% 6%;background:rgba(255,248,243,.94);border-radius:10px;padding:12px 16px;max-inline-size:52%}
+.premiere .art .panel b{display:block;color:var(--magenta);font-size:20px;line-height:1.2}
+.premiere .art .note{position:absolute;inset:auto 10px 8px auto;font-size:11px;color:var(--darkgray)}
+.datepill{display:inline-block;border:1px solid var(--red);color:var(--red);border-radius:999px;font-size:11.5px;font-weight:500;padding:3px 10px}
 .premiere h2{font-size:34px;margin-block:12px}
 .media{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-block-start:48px}
 .media .ph{aspect-ratio:16/9}
@@ -145,24 +161,23 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .experts{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-block-start:36px}
 .expert{background:var(--white);border:1px solid #e1dfe9;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .expert .portrait{aspect-ratio:4/5;border:0;border-radius:0;position:relative}
-.expert .portrait::after{content:"";position:absolute;inset:auto 0 0 0;block-size:4px;background:var(--grad)}
 .expert .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
-.discipline{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--violet);background:#f1ecfa;border-radius:999px;padding:3px 10px;margin-block-end:6px}
+.discipline{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);background:transparent;border:1px solid var(--red);border-radius:999px;padding:3px 10px;margin-block-end:6px}
 .expert h3{font-size:17px}
 .expert .role{font-size:13px;color:var(--muted);line-height:1.4}
 .expert blockquote{margin:12px 0 0;padding-block-start:12px;border-block-start:1px solid var(--line);font-style:italic;color:var(--indigo);font-size:13.5px;line-height:1.45}
 .expert .textlink{margin-block-start:auto;padding-block-start:12px;font-size:13px}
-.coll-foot{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;margin-block-start:28px;padding:20px 24px;border-radius:var(--radius);background:var(--lav);border:1px solid #e6e3f1}
-.coll-foot .mark{inline-size:26px;block-size:32px}
+.coll-foot{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;margin-block-start:28px;padding:20px 24px;border-radius:var(--radius);background:var(--lav);border:1px solid var(--line)}
 .coll-foot p{font-size:14.5px;color:var(--body)}
 .coll-foot strong{color:var(--indigo)}
 /* Microsoft + connect */
 .closing{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 .journey{display:grid;grid-template-columns:repeat(5,1fr);margin-block-start:26px}
 .stop{position:relative;padding-inline-end:12px}
-.stop::before{content:"";position:absolute;inset-block-start:6px;inset-inline:12px 0;block-size:2px;background:var(--grad)}
+.journey{background:var(--progress) 0 7px/100% 2px no-repeat}
+.stop::before{display:none}
 .stop:last-child::before{display:none}
-.stop i{display:block;inline-size:13px;block-size:13px;border-radius:50%;border:2px solid var(--violet);background:var(--white);position:relative;z-index:1}
+.stop i{display:block;inline-size:13px;block-size:13px;border-radius:50%;border:2px solid var(--magenta);background:var(--white);position:relative;z-index:1}
 .stop h4{font-size:14.5px;margin-block:10px 2px}
 .stop p{font-size:12.5px;color:var(--muted);line-height:1.45}
 .connect h3{font-size:19px}
@@ -172,14 +187,19 @@ clip-path:none;box-shadow:0 6px 20px rgba(26,35,151,.25)}
 .field input{flex:1;min-inline-size:0;border:1px solid #d6d5de;border-radius:999px;padding:9px 14px;font:inherit;font-size:14px}
 .field button{border:0;border-radius:999px;background:var(--indigo);color:#fff;font:inherit;font-weight:600;font-size:14px;padding:9px 18px;cursor:pointer}
 .consent{font-size:11.5px;color:var(--muted);margin-block-start:10px}
-footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
+footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding-block:30px}
 .review{background:#fff8d9;border-block-start:1px solid #ecd889;color:#4a3d00;font-size:12.5px;padding-block:12px}
 .review b{font-weight:700}
 @media (max-width:1100px){.links a:nth-child(n+6){display:none}}
 @media (max-width:980px){
 .wrap{padding-inline:24px}
 .links{display:none}
-.hero,.premiere,.closing,.paths,.next,.coll-foot{grid-template-columns:1fr}
+.premiere,.closing,.paths,.next,.coll-foot{grid-template-columns:1fr}
+.hero-art{background-image:none!important;min-block-size:0}
+.hero-art::before{content:"";display:block;aspect-ratio:3/1;background:var(--warmwhite) center/cover no-repeat;background-image:var(--banner)}
+.hero{min-block-size:0;padding-block:28px 40px}
+.film .panel{position:static;max-inline-size:none;margin:0;border-radius:0}
+.film .poster{display:flex;flex-direction:column;justify-content:flex-end}
 .experts{grid-template-columns:1fr 1fr}
 .mindsets{grid-template-columns:1fr 1fr}
 .offers,.media{grid-template-columns:1fr}
@@ -192,41 +212,58 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 @media (max-width:560px){.mindsets,.experts{grid-template-columns:1fr}.h2{font-size:30px}}
 @media print{.site-head{position:static}.band{padding-block:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.uhf{background:var(--white);border-block-end:1px solid var(--line)}
+.uhf .wrap{display:flex;align-items:center;gap:26px;padding-block:12px}
+.ms-nav{display:flex;gap:20px;font-size:13px}
+.ms-nav a{text-decoration:none;color:var(--ink)}
+.localnav .links{margin-inline-start:12px}
+.bar{background:var(--magenta)}
 </style>
 </head>
 <body>
 <header class="site-head">
-<nav class="nav" aria-label="Lab">
+<div class="uhf" aria-label="Microsoft">
 <div class="wrap">
 <a class="ms" href="https://www.microsoft.com" aria-label="Microsoft"><i aria-hidden="true"><b style="background:#f25022"></b><b style="background:#7fba00"></b><b style="background:#00a4ef"></b><b style="background:#ffb900"></b></i>Microsoft</a>
-<span class="divider" aria-hidden="true"></span>
+<nav class="ms-nav" aria-label="Microsoft"><a href="#">AI</a><a href="#">Microsoft 365</a><a href="#">Learn</a><a href="#">Careers</a><a href="#">More</a></nav>
+<span style="margin-inline-start:auto;font-size:12px;color:var(--muted)">[Universal Header Footer (UHF)]</span>
+</div>
+</div>
+<nav class="localnav" aria-label="The Frontier Mindset Lab">
+<div class="wrap">
 <a class="brand" href="#top">The Frontier Mindset Lab</a>
 <div class="links">
-<a href="#why">Why now</a><a href="#mindset">The Frontier Mindset</a><a href="#series">The series</a><a href="#paths">For leaders</a><a href="#paths-pro">For professionals</a><a href="#start">Get started</a><a href="#ama">Ask Aneesh</a><a href="#collective">The Collective</a>
+<a href="#why">Why now</a><a href="#mindset">The Frontier Mindset</a><a href="#series">The Human Edge series</a><a href="#paths">For leaders</a><a href="#paths-pro">For professionals</a><a href="#start">Get started</a><a href="#ama">Ask Aneesh</a><a href="#collective">The Collective</a>
 </div>
 <a class="choose" href="#paths">Choose your path</a>
 </div>
 </nav>
-<div class="gradrule"></div>
 <div class="bar"><a href="#ama">Ask Aneesh anything · Live AMA · [Date, late January] · Submit your question →</a></div>
 </header>
 <main id="top">
-<!-- 1 HERO -->
-<section class="warm" aria-labelledby="hero-h">
+<!-- 1 HERO: banner key art (3:1), copy in the open cream space -->
+<section class="hero-art" aria-labelledby="hero-h">
 <div class="wrap hero">
-<div>
-<div class="eyebrow"><span class="mark" aria-hidden="true"></span>The Frontier Mindset Lab</div>
-<h1 id="hero-h" class="display">Expanding human capability in the age of AI</h1>
-<p class="lede">AI is changing work. The bigger question is what people can now do with AI that they couldn't do before, and how leaders help them get there. The Frontier Mindset Lab turns that question into practice.</p>
+<div class="copy">
+<div class="eyebrow">The Frontier Mindset Lab</div>
+<h1 id="hero-h" class="display" style="margin-block-start:12px">More capable people, not simply more capable AI.</h1>
+<p class="lede">AI is changing work. The bigger question is what people can now do with AI that they couldn't do before, and how leaders help them get there. The Lab turns that question into practice.</p>
 <div class="cta-row">
 <a class="btn p" href="#film">Watch the intro</a>
 <a class="btn tbc" href="#start">Get the leader one-pager</a>
 </div>
-<a class="textlink" href="#series">Changing how you work? Start the video series →</a>
+<a class="textlink" href="#series">Changing how you work? Start the Human Edge series →</a>
 </div>
-<div id="film" class="ph play" style="aspect-ratio:16/10" role="img" aria-label="Placeholder for the intro video">
-<span class="cap"><strong>ASSET-01</strong><br>Intro video: what the Lab is and why now · Aneesh Raman, 60–90 sec · Captions required</span>
 </div>
+</section>
+<!-- 1b INTRO FILM: title card on the wide key art -->
+<section class="film" aria-label="Intro video">
+<div class="wrap">
+<div id="film" class="poster" role="img" aria-label="Intro video poster: title card on the glass key art">
+<div class="panel"><div class="eyebrow">The Human Edge</div><h2>Inside the Frontier Mindset Lab</h2><p style="font-size:14px;color:var(--muted);margin-block-start:6px">Aneesh Raman · 60–90 sec · [Title to confirm]</p></div>
+<span class="play" aria-hidden="true"></span>
+</div>
+<p class="cap"><strong style="color:var(--magenta)">ASSET-01</strong> Intro video: what the Lab is and why now. Captions required. Poster uses the wide key art title card.</p>
 </div>
 </section>
 <!-- 2 WHY NOW -->
@@ -255,7 +292,7 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 <h2 id="fm-h" class="h2">What is the Frontier Mindset? <span class="pill">Working definition</span></h2>
 <div class="quote"><p>The Frontier Mindset is how we learn, choose and create as AI keeps changing what work can be.</p></div>
 <p style="max-inline-size:600px;font-size:15px">It isn't a technical skill or a destination, but a way of working rooted in our human edge: the ability to keep getting better through practice. Anyone can build it, but no one builds it alone.</p>
-<p class="statement" style="margin-block-start:24px;max-inline-size:620px">The goal is simple: more capable people, not simply more capable AI.</p>
+<p class="statement" style="margin-block-start:24px;max-inline-size:620px">The goal: expanding human capability in the age of AI.</p>
 <div class="spine">
 <div><div class="eyebrow">01 · How to AI</div><h3>Use AI well</h3><p>Adapt as work changes, and use judgment about where and how AI contributes.</p></div>
 <div><div class="eyebrow">02 · How to human with AI</div><h3>Reimagine what work can become</h3><p>Do things with AI that weren't possible before: different work, stronger human contribution and new value.</p></div>
@@ -268,7 +305,7 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 <div class="wrap">
 <div class="series-head">
 <div>
-<div class="eyebrow">The Frontier Mindset video series</div>
+<div class="eyebrow">The Human Edge video series</div>
 <h2 id="series-h" class="h2" style="margin-block-start:8px">The mindsets in practice</h2>
 <p class="lede">Short chapters with Aneesh Raman, one for each mindset, on AI Skills Navigator. Watch them in order or start where you are. They're working lenses, and we'll refine them as we learn.</p>
 </div>
@@ -365,7 +402,7 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 <div class="offers">
 <article class="card offer">
 <div class="top"><span class="eyebrow">Watch</span><span class="status">Available at launch</span></div>
-<h3>The Frontier Mindset video series</h3>
+<h3>The Human Edge video series</h3>
 <p>Short chapters on each mindset, under 30 minutes in all, on AI Skills Navigator. For leaders and the people they lead.</p>
 <div class="spacer"></div>
 <a class="btn tbc" href="#series">Start the series</a>
@@ -406,7 +443,7 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 <section id="ama" class="lav band" aria-labelledby="ama-h">
 <div class="wrap">
 <div class="premiere">
-<div class="ph" role="img" aria-label="AMA key art placeholder"><strong>ASSET-06</strong>AMA key art (16:9), Aneesh portrait<br>Becomes the live embed on the day, then the replay</div>
+<div class="art" role="img" aria-label="AMA key art on the wide glass art"><div class="panel"><div class="eyebrow">Live AMA</div><b>Ask Aneesh anything</b></div><span class="note">ASSET-06 · live embed on the day, then the replay</span></div>
 <div>
 <span class="datepill">Live AMA · [Date, late January] · [Platform]</span>
 <h2 id="ama-h">Ask Aneesh anything</h2>
@@ -480,7 +517,6 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 </article>
 </div>
 <div class="coll-foot">
-<span class="mark" aria-hidden="true"></span>
 <p><strong>Coming from the Collective:</strong> design principles for building human capability in the age of AI. We'll share them as they take shape. [Announcement timing to confirm: launch or World Economic Forum week]</p>
 <a class="btn" href="#connect">Follow the work</a>
 </div>
@@ -521,6 +557,6 @@ footer{background:var(--navy);color:#dfe2ff;font-size:12.5px;padding-block:30px}
 </section>
 </main>
 <footer><div class="wrap">[Standard Microsoft footer: privacy, terms, trademarks, Global Skilling links per template default]</div></footer>
-<div class="review"><div class="wrap"><b>Preview v5 · for review, updated December 2, 2026 (adds the Frontier Mindset Collective and the AMA).</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet. Built to the v0.4 wireframe.</div></div>
+<div class="review"><div class="wrap"><b>Preview v6 · December 10, 2026 · Campaign Toolkit v3 branding.</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet. Built to wireframe v6.</div></div>
 </body>
 </html>
