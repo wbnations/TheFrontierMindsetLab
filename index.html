@@ -231,60 +231,109 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
 .film .play::after{border-width:15px 0 15px 24px}
 .film .cap{margin-block-start:12px}
 @media (max-width:720px){.film .film-head{padding-block:36px 20px}.film .play{inline-size:64px;block-size:64px}}
+
+/* v8 draft: Microsoft events header + template hero */
+.site-head{position:static}
+.uhf2{background:#fff;border-block-end:1px solid #e6e6e6}
+.uhf2-row{display:flex;align-items:center;gap:22px;max-inline-size:1440px;margin-inline:auto;padding:12px 40px}
+.uhf2 .ms{font-size:21px;color:#737373}
+.uhf2 .ms i{grid-template-columns:10px 10px}.uhf2 .ms i b{inline-size:10px;block-size:10px}
+.sep{inline-size:1.5px;block-size:26px;background:#262626}
+.evt{font-size:19px;font-weight:600;color:#262626;text-decoration:none}
+.evt-nav{display:flex;gap:22px;font-size:14px;margin-inline-start:6px}
+.evt-nav a{color:#262626;text-decoration:none}.evt-nav span{font-size:11px;color:#616161}
+.search{margin-inline-start:auto;background:#000;color:#fff;font-size:14px;padding:8px 14px;border-radius:2px;text-decoration:none}
+.uhf-note{position:absolute;inset-inline-end:40px;margin-block-start:2px;font-size:10.5px;color:#8a8a8a;display:none}
+.hero2{background:linear-gradient(115deg,#702573 0%,#86306f 38%,#b44d77 68%,#FFA38B 100%);color:#fff}
+.hero2-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding-block:88px 96px}
+.hero2 .eyebrow{color:#fff;opacity:.92}
+.hero2 .display{color:#fff;font-size:52px;margin-block-start:14px}
+.hero2 .lede{color:#fff;font-size:17px;margin-block-start:20px;max-inline-size:520px}
+.btn.w{background:#fff;color:var(--magenta);border-color:#fff}
+.btn.o{background:transparent;color:#fff;border-color:#fff}
+.hero2 .btn.tbc{outline-color:#fff}
+.hero2 .textlink{color:#fff}
+.vcard{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:24px;padding:20px;backdrop-filter:blur(6px)}
+.vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:radial-gradient(120% 90% at 30% 35%,#5b4a4a 0%,#3a2b2c 55%,#291817 100%)}
+.vid .play{position:absolute;inset:50% auto auto 50%;translate:-50% -50%;inline-size:76px;block-size:76px;border-radius:16px;background:rgba(255,255,255,.88);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.vid .play::after{content:"";position:absolute;inset:50% auto auto 54%;translate:-50% -50%;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--magenta)}
+.vid .vlabel{position:absolute;inset:auto 14px 12px 14px;font-size:12px;color:rgba(255,255,255,.8)}
+.vid .vlabel b{color:#fff;margin-inline-end:6px}
+.vmeta{margin-block-start:14px;font-size:14px;color:#fff;line-height:1.45}
+.tabs{position:sticky;inset-block-start:0;z-index:15;background:#fff;border-block-end:1px solid #e1e1e1}
+.tabs .wrap{display:flex;gap:40px;overflow:auto;white-space:nowrap}
+.tabs a{display:block;padding-block:18px 14px;font-size:15px;font-weight:600;color:#262626;text-decoration:none;border-block-end:4px solid transparent}
+.tabs a.on{border-color:var(--magenta);color:var(--magenta)}
+.companion{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.glass{margin:0}
+.glass-img{aspect-ratio:1680/944;border-radius:var(--radius);background:var(--warmwhite) center/cover no-repeat;background-image:var(--wide)}
+.glass figcaption{font-size:12px;color:var(--muted);margin-block-start:8px}
+@media (max-width:980px){
+  .uhf2-row{padding-inline:20px}.evt-nav{display:none}
+  .hero2-grid,.companion{grid-template-columns:1fr;gap:32px;padding-block:48px 56px}
+  .hero2 .display{font-size:40px}
+}
+
+/* v8.1: lighter hero gradient, dark text */
+.hero2{background:linear-gradient(115deg,#FFF8F3 0%,#FBEFF0 35%,#F7E1E6 62%,#FDD8CB 88%,#FFCDB9 100%);color:var(--body)}
+.hero2 .eyebrow{color:var(--red);opacity:1}
+.hero2 .display{color:var(--magenta)}
+.hero2 .lede{color:var(--body)}
+.hero2 .textlink{color:var(--magenta)}
+.hero2 .btn.w{background:var(--magenta);color:#fff;border-color:var(--magenta)}
+.hero2 .btn.o{background:#fff;color:var(--magenta);border-color:var(--magenta)}
+.hero2 .btn.tbc{outline-color:var(--magenta)}
+.vcard{background:rgba(255,255,255,.55);border-color:rgba(112,37,115,.14);box-shadow:0 12px 36px rgba(112,37,115,.08)}
+.vmeta{color:var(--body)}
+.vmeta b{color:var(--magenta)}
+.vid .play{background:#fff}
 </style>
 </head>
 <body>
 
 <header class="site-head">
-  <div class="uhf" aria-label="Microsoft">
-    <div class="wrap">
+  <div class="uhf2" aria-label="Microsoft events header">
+    <div class="uhf2-row">
       <a class="ms" href="https://www.microsoft.com" aria-label="Microsoft"><i aria-hidden="true"><b style="background:#f25022"></b><b style="background:#7fba00"></b><b style="background:#00a4ef"></b><b style="background:#ffb900"></b></i>Microsoft</a>
-      <nav class="ms-nav" aria-label="Microsoft"><a href="#">AI</a><a href="#">Microsoft 365</a><a href="#">Learn</a><a href="#">Careers</a><a href="#">More</a></nav>
-      <span style="margin-inline-start:auto;font-size:12px;color:var(--muted)">[Universal Header Footer (UHF)]</span>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="evt" href="#">Microsoft events</a>
+      <nav class="evt-nav" aria-label="Microsoft events"><a href="#">Signature events <span>&#8964;</span></a><a href="#">Global events <span>&#8964;</span></a><a href="#">Browse catalog <span>&#8964;</span></a><a href="#">More <span>&#8964;</span></a></nav>
+      <a class="search" href="#">Search all events</a>
     </div>
+    <div class="uhf-note">[Microsoft events header: template default, not editable]</div>
   </div>
-  <nav class="localnav" aria-label="The Human Edge">
-    <div class="wrap">
-      <a class="brand" href="#top">The Human Edge</a>
-      <div class="links">
-        <a href="#why">Why now</a><a href="#mindset">The Frontier Mindset</a><a href="#series">The video series</a><a href="#paths">For leaders</a><a href="#paths-pro">For professionals</a><a href="#start">Starter kit</a><a href="#ama">Ask Aneesh</a>
-      </div>
-      <a class="choose" href="#paths">Choose your path</a>
-    </div>
-  </nav>
-  <div class="bar"><a href="#start">New: The Human Edge Starter Kit · Videos, skill files and a leader guide · Get the kit →</a></div>
+  <div class="bar"><a href="#start">New: The Human Edge Starter Kit &middot; Videos, skill files and a leader guide &middot; Get the kit &rarr;</a></div>
 </header>
 
 <main id="top">
 
-<!-- 1 HERO: banner key art (3:1), copy in the open cream space -->
-<section class="hero-art" aria-labelledby="hero-h">
-  <div class="wrap hero">
+<!-- 1 HERO: template hero, gradient background, copy left, intro video right -->
+<section class="hero2" aria-labelledby="hero-h">
+  <div class="wrap hero2-grid">
     <div class="copy">
       <div class="eyebrow">The Human Edge</div>
-      <h1 id="hero-h" class="display" style="margin-block-start:12px">More capable people, not simply more capable AI.</h1>
+      <h1 id="hero-h" class="display">More capable people, not simply more capable AI.</h1>
       <p class="lede">AI is changing work. The bigger question is what people can now do with AI that they couldn't do before, and how leaders help them get there. The Human Edge is about turning that question into practice.</p>
       <div class="cta-row">
-        <a class="btn p" href="#film">Watch the intro</a>
-        <a class="btn tbc" href="#start">Get the leader one-pager</a>
+        <a class="btn w" href="#film">Watch the intro</a>
+        <a class="btn o tbc" href="#start">Get the leader one-pager</a>
       </div>
-      <a class="textlink" href="#series">Changing how you work? Start the video series →</a>
+      <a class="textlink" href="#series">Changing how you work? Start the video series &rarr;</a>
+    </div>
+    <div class="vcard" id="film">
+      <div class="vid" role="img" aria-label="Intro video: Aneesh Raman, Why the human side of AI matters now">
+        <span class="play" aria-hidden="true"></span>
+        <span class="vlabel"><b>ASSET-01</b> Poster: a frame of Aneesh from the January 5 shoot</span>
+      </div>
+      <p class="vmeta"><b>Why the human side of AI matters now</b><br>Aneesh Raman &middot; 60&ndash;90 sec &middot; [Title to confirm]</p>
     </div>
   </div>
 </section>
 
-<!-- 1b INTRO FILM: full-width (edge-to-edge) 16:9 video, title above it on the cream band -->
-<section class="film" aria-labelledby="film-h">
-  <div class="wrap film-head">
-    <div class="eyebrow">Watch the intro</div>
-    <h2 id="film-h" class="h2" style="margin-block-start:8px">Why the human side of AI matters now</h2>
-    <p class="meta">Aneesh Raman · 60–90 sec · [Title to confirm]</p>
-  </div>
-  <div id="film" class="poster" role="img" aria-label="Intro video poster: Aneesh Raman, The Human Edge">
-    <span class="play" aria-hidden="true"></span>
-  </div>
-  <div class="wrap"><p class="cap"><strong style="color:var(--magenta)">ASSET-01</strong> Intro video: what the Human Edge is about and why now. Full-width 16:9 player, edge to edge, no rounded corners; falls back to container width if the template can't go full-bleed. Poster: a frame from the shoot (wide key art until then). Captions required; no autoplay with sound.</p></div>
-</section>
+<!-- In-page navigation: template sticky tab bar under the hero -->
+<nav class="tabs" aria-label="On this page">
+  <div class="wrap"><a class="on" href="#why">Why now</a><a href="#mindset">The Frontier Mindset</a><a href="#series">The video series</a><a href="#paths">For leaders</a><a href="#paths-pro">For professionals</a><a href="#start">Starter kit</a><a href="#ama">Ask Aneesh</a></div>
+</nav>
 
 <!-- 2 WHY NOW -->
 <section id="why" class="lav band" aria-labelledby="why-h">
@@ -310,10 +359,15 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
 <!-- 3 FRONTIER MINDSET -->
 <section id="mindset" class="warm band" aria-labelledby="fm-h">
   <div class="wrap">
+    <div class="companion">
+      <div>
     <h2 id="fm-h" class="h2">What is the Frontier Mindset? <span class="pill">Working definition</span></h2>
     <div class="quote"><p>The Frontier Mindset is how we learn, choose and create as AI keeps changing what work can be.</p></div>
     <p style="max-inline-size:600px;font-size:15px">It isn't a technical skill or a destination, but a way of working rooted in our human edge: the ability to keep getting better through practice. Anyone can build it, but no one builds it alone.</p>
     <p class="statement" style="margin-block-start:24px;max-inline-size:620px">The goal: expanding human capability in the age of AI.</p>
+      </div>
+      <figure class="glass"><div class="glass-img" role="img" aria-label="Glass key art"></div><figcaption>Key art (wide), full composition</figcaption></figure>
+    </div>
     <div class="spine">
       <div><div class="eyebrow">01 · How to AI</div><h3>Use AI well</h3><p>Adapt as work changes, and use judgment about where and how AI contributes.</p></div>
       <div><div class="eyebrow">02 · How to human with AI</div><h3>Reimagine what work can become</h3><p>Do things with AI that weren't possible before: different work, stronger human contribution and new value.</p></div>
@@ -535,7 +589,7 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
 </main>
 
 <footer><div class="wrap">[Standard Microsoft footer: privacy, terms, trademarks, Global Skilling links per template default]</div></footer>
-<div class="review"><div class="wrap"><b>Preview v7.2 · December 17, 2026 · The Human Edge · Starter Kit banner · Full-width intro video · Campaign Toolkit v3 branding.</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet. Built to wireframe v7.</div></div>
+<div class="review"><div class="wrap"><b>Preview v8 · December 18, 2026 · Microsoft events header · Template hero with the intro video · Glass art as a companion to the Frontier Mindset section.</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet. Built to wireframe v8.</div></div>
 
 </body>
 </html>
