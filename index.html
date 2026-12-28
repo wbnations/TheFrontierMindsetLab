@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Human Edge | Microsoft</title>
-<meta name="description" content="The Human Edge: expanding human capability in the age of AI. AI is changing work; build the human side of AI transformation through practice.">
+<meta name="description" content="AI keeps getting better. The human edge is how we do too. Start to build the Frontier Mindset with a video series and a Copilot skill.">
 <style>@import url(assets/key-art/key-art.css);
 
 
@@ -287,6 +287,74 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
 .vmeta{color:var(--body)}
 .vmeta b{color:var(--magenta)}
 .vid .play{background:#fff}
+
+/* ---- v9: simplified three-step flow, AEM-supported patterns ---- */
+.hero2 .display{color:#000}
+.step{display:inline-flex;align-items:center;gap:10px}
+.step .n{display:inline-grid;place-content:center;inline-size:28px;block-size:28px;border-radius:50%;background:var(--magenta);color:#fff;font-size:13px;font-weight:700;letter-spacing:0}
+.steps-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-block-start:0;padding-block:26px;border-block-end:1px solid var(--line)}
+.steps-strip a{text-decoration:none;color:var(--body);display:flex;gap:12px;align-items:flex-start}
+.steps-strip b{display:block;color:var(--magenta);font-size:16px}
+.steps-strip span.t{font-size:14px;color:var(--muted)}
+.begin{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-block-start:40px}
+.begin .card h3{font-size:22px}
+.begin .card p{font-size:15px}
+.kit-next{display:grid;grid-template-columns:1fr;margin-block-start:22px}
+.kit-next .card{display:flex;justify-content:space-between;align-items:center;gap:24px;background:rgba(255,255,255,.65);box-shadow:none}
+.kit-next h3{font-size:18px;margin-block:8px 6px}
+.kit-next p{font-size:14px;color:var(--muted);max-inline-size:640px}
+.formlink{margin-block-start:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.formnote{font-size:12.5px;color:var(--muted);margin-block-start:10px}
+.after-ama{margin-block-start:48px;border:1.5px dashed #c9b7c4;border-radius:16px;padding:20px 22px 24px;background:rgba(255,255,255,.45)}
+.after-ama .hd{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.after-ama .hd b{color:var(--magenta);font-size:16px}
+.after-ama .media{margin-block-start:16px}
+.changes{background:#fff8d9;border-block-start:1px solid #ecd889;color:#4a3d00;font-size:13px;padding-block:18px}
+.changes h2{font-size:15px;margin-block-end:6px;color:#4a3d00}
+.changes ul{margin:0;padding-inline-start:18px;columns:2;column-gap:40px}
+.changes li{margin-block:3px;break-inside:avoid}
+@media (max-width:900px){.steps-strip,.begin{grid-template-columns:1fr}.kit-next .card{flex-direction:column;align-items:flex-start}.changes ul{columns:1}}
+
+/* ---- v9.1: playlist feature + skill feature, no AMA ---- */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-block-start:36px;background:var(--white);border:1px solid #d6d5de;border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(112,37,115,.08)}
+.feature.flip{grid-template-columns:1fr 1.1fr}
+.cover{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden}
+.cover .ph{block-size:100%;border-radius:16px}
+.cover .badge{position:absolute;inset:16px auto auto 16px;display:inline-flex;align-items:center;gap:8px;background:rgba(32,31,30,.82);color:#fff;font-size:13px;font-weight:600;border-radius:8px;padding:6px 10px}
+.cover .badge i{display:grid;grid-template-columns:7px 7px;gap:1px}.cover .badge i b{inline-size:7px;block-size:7px;display:block}
+.cover .cap{position:absolute;inset:auto 14px 12px auto;font-size:11px;color:var(--muted);background:rgba(255,255,255,.8);border-radius:6px;padding:2px 8px}
+.meta{display:inline-flex;align-items:center;gap:8px;background:#F1EEEC;border-radius:10px;padding:6px 12px;font-size:13.5px;color:#3b3a39}
+.feature h3{font-size:30px;line-height:1.15;color:var(--magenta);margin-block:14px 12px}
+.feature p{font-size:15.5px}
+.chapters{display:flex;flex-wrap:wrap;gap:8px;margin-block:16px 22px;padding:0;list-style:none}
+.chapters li{font-size:13.5px;font-weight:600;color:var(--magenta);border:1px solid #d9c6d8;border-radius:999px;padding:4px 12px;background:#fff}
+.signin{font-size:13px;color:var(--muted);margin-block-start:12px}
+.howto{counter-reset:s;list-style:none;padding:0;margin-block:18px 22px;display:grid;gap:12px}
+.howto li{display:grid;grid-template-columns:30px 1fr;gap:12px;font-size:15px;align-items:start}
+.howto li::before{counter-increment:s;content:counter(s);display:grid;place-content:center;inline-size:28px;block-size:28px;border-radius:50%;background:var(--magenta);color:#fff;font-size:13px;font-weight:700}
+.newtag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--magenta);color:#fff;border-radius:999px;padding:3px 10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-block-start:22px}
+.pair .card h3{font-size:20px;margin-block:10px 8px}
+.pair .card p{font-size:14.5px}
+.pair .card.soft{background:rgba(255,255,255,.65);box-shadow:none}
+@media (max-width:900px){.feature,.feature.flip,.pair{grid-template-columns:1fr;gap:24px}.feature h3{font-size:24px}}
+
+/* ---- v9.2: tighter sections, questions list, one numbered set ---- */
+.band{padding-block:48px}
+.hero2-grid{padding-block:56px 60px}
+.defn+.quote{margin-block-start:0}
+.companion{padding-block:0!important;gap:40px}
+.feature{margin-block-start:26px;padding:24px 28px}
+.qs li{padding:7px 0!important}
+.spine{margin-block-start:28px}
+.qs{list-style:none;padding:0;margin:16px 0 18px}
+.qs li{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:9px 0;border-block-start:1px solid var(--line);font-size:15px;line-height:1.4}
+.qs li:last-child{border-block-end:1px solid var(--line)}
+.qs b{color:var(--magenta)}
+.lead-note{font-size:14.5px!important;margin-block-end:20px}
+.defn{margin-block:18px 0}
+.defn .eyebrow{margin-block-end:8px}
+@media (max-width:900px){.band{padding-block:44px}.hero2-grid{padding-block:40px 44px}.companion{gap:24px}}
 </style>
 </head>
 <body>
@@ -302,7 +370,7 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
     </div>
     <div class="uhf-note">[Microsoft events header: template default, not editable]</div>
   </div>
-  <div class="bar"><a href="#start">New: The Human Edge Starter Kit &middot; Videos, skill files and a leader guide &middot; Get the kit &rarr;</a></div>
+  <div class="bar"><span style="color:#fff">New: a Copilot skill that brings the Frontier Mindset to your own work &middot; </span><a href="#start">Put it into practice</a></div>
 </header>
 
 <main id="top">
@@ -312,13 +380,12 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
   <div class="wrap hero2-grid">
     <div class="copy">
       <div class="eyebrow">The Human Edge</div>
-      <h1 id="hero-h" class="display">More capable people, not simply more capable AI.</h1>
-      <p class="lede">AI is changing work. The bigger question is what people can now do with AI that they couldn't do before, and how leaders help them get there. The Human Edge is about turning that question into practice.</p>
+      <h1 id="hero-h" class="display">AI keeps getting better. The human edge is how we do too.</h1>
+      <p class="lede">The goal is more capable people, not simply more capable AI: people doing things they couldn't do before. The Frontier Mindset is how we get there, through practice and with leaders who make room for it.</p>
       <div class="cta-row">
-        <a class="btn w" href="#film">Watch the intro</a>
-        <a class="btn o tbc" href="#start">Get the leader one-pager</a>
+        <a class="btn p" href="#learn">Watch the video series</a>
+        <a class="btn" href="#start">Put it into practice</a>
       </div>
-      <a class="textlink" href="#series">Changing how you work? Start the video series &rarr;</a>
     </div>
     <div class="vcard" id="film">
       <div class="vid" role="img" aria-label="Intro video: Aneesh Raman, Why the human side of AI matters now">
@@ -330,257 +397,100 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
   </div>
 </section>
 
-<!-- In-page navigation: template sticky tab bar under the hero -->
+<!-- In-page navigation: template tab bar under the hero -->
 <nav class="tabs" aria-label="On this page">
-  <div class="wrap"><a class="on" href="#why">Why now</a><a href="#mindset">The Frontier Mindset</a><a href="#series">The video series</a><a href="#paths">For leaders</a><a href="#paths-pro">For professionals</a><a href="#start">Starter kit</a><a href="#ama">Ask Aneesh</a></div>
+  <div class="wrap"><a class="on" href="#mindset">The Frontier Mindset</a><a href="#learn">Watch the video series</a><a href="#start">Put it into practice</a><a href="#connect">Stay connected</a></div>
 </nav>
 
-<!-- 2 WHY NOW -->
-<section id="why" class="lav band" aria-labelledby="why-h">
-  <div class="wrap">
-    <h2 id="why-h" class="h2">The moment we're in</h2>
-    <p class="lede">AI keeps getting better. The question is whether we will too. Many people feel three fears at once:</p>
-    <div style="margin-block-start:30px">
-      <div class="fear"><div><div class="eyebrow">Fear</div><h3>Using it too little</h3></div><p>the worry of falling behind as the tools, and the work, move on.</p></div>
-      <div class="fear"><div><div class="eyebrow">Fear</div><h3>Trusting it too much</h3></div><p>the worry of handing over judgment that should stay human.</p></div>
-      <div class="fear"><div><div class="eyebrow">Fear</div><h3>Being replaced by it</h3></div><p>the longer-term worry that there won't be a place for people in the work.</p></div>
-    </div>
-    <div class="reframe">
-      <p class="statement">Each fear is understandable. None of them has to decide what happens next.</p>
-    </div>
-    <div class="callout">
-      <p class="statement">The better question isn't what AI can't do. It's what people can now do with AI that they couldn't do before.</p>
-      <p style="margin-block-start:10px;font-size:15px">People get there the way they build any capability: through practice. That's where the human side of AI transformation begins.</p>
-    </div>
-    <p class="fine">This isn't a promise that AI will work out on its own. Building around human potential is real work, for people and for the leaders who shape how work gets done. The Human Edge is one place to start: practical, tested at Microsoft first, and honest about what we're still learning.</p>
-  </div>
-</section>
-
-<!-- 3 FRONTIER MINDSET -->
+<!-- 2 FRONTIER MINDSET (step 1: understand) -->
 <section id="mindset" class="warm band" aria-labelledby="fm-h">
   <div class="wrap">
     <div class="companion">
       <div>
-    <h2 id="fm-h" class="h2">What is the Frontier Mindset? <span class="pill">Working definition</span></h2>
+    <div class="eyebrow">The idea</div>
+    <h2 id="fm-h" class="h2" style="margin-block-start:12px">What is the Frontier Mindset?</h2>
+    <div class="defn"><div class="eyebrow">Our working definition</div></div>
     <div class="quote"><p>The Frontier Mindset is how we learn, choose and create as AI keeps changing what work can be.</p></div>
-    <p style="max-inline-size:600px;font-size:15px">It isn't a technical skill or a destination, but a way of working rooted in our human edge: the ability to keep getting better through practice. Anyone can build it, but no one builds it alone.</p>
-    <p class="statement" style="margin-block-start:24px;max-inline-size:620px">The goal: expanding human capability in the age of AI.</p>
+    <p style="max-inline-size:600px;font-size:15px">It isn't a technical skill or a destination, but a way of working rooted in our human edge: the ability to keep getting better through practice. Anyone can build it, but no one builds it alone: leaders and organizations create the culture, feedback and room to try.</p>
       </div>
-      <figure class="glass"><div class="glass-img" role="img" aria-label="Glass key art"></div><figcaption>Key art (wide), full composition</figcaption></figure>
+      <figure class="glass"><div class="glass-img" role="img" aria-label="Glass key art"></div></figure>
     </div>
     <div class="spine">
-      <div><div class="eyebrow">01 · How to AI</div><h3>Use AI well</h3><p>Adapt as work changes, and use judgment about where and how AI contributes.</p></div>
-      <div><div class="eyebrow">02 · How to human with AI</div><h3>Reimagine what work can become</h3><p>Do things with AI that weren't possible before: different work, stronger human contribution and new value.</p></div>
-      <div><div class="eyebrow">03 · Culture</div><h3>Build capability through practice</h3><p>People develop through doing and feedback. Leaders shape the culture, workflows and room to practice.</p></div>
+      <div><div class="eyebrow">How to AI</div><h3>Use AI well</h3><p>Adapt as work changes, and use judgment about where and how AI contributes.</p></div>
+      <div><div class="eyebrow">How to human with AI</div><h3>Reimagine what work can become</h3><p>Do things with AI that weren't possible before: different work, stronger human contribution and new value.</p></div>
+      <div><div class="eyebrow">Culture</div><h3>Build capability through practice</h3><p>People develop through doing and feedback. Leaders shape the culture, workflows and room to practice.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 4 SERIES -->
-<section id="series" class="lav band" aria-labelledby="series-h">
+<!-- 3 PLAYLIST FEATURE -->
+<section id="learn" class="lav band" aria-labelledby="series-h">
   <div class="wrap">
-    <div class="series-head">
-      <div>
-        <div class="eyebrow">The video series</div>
-        <h2 id="series-h" class="h2" style="margin-block-start:8px">The mindsets in practice</h2>
-        <p class="lede">Short chapters with Aneesh Raman, one for each mindset, on AI Skills Navigator. Watch them in order or start where you are. They're working lenses, and we'll refine them as we learn.</p>
+    <div class="eyebrow">Start here</div>
+    <h2 id="series-h" class="h2" style="margin-block-start:8px">Start with the video series</h2>
+    <p class="lede">If you have questions about AI and your work, you're not alone. They're fair questions. Aneesh Raman takes on the big ones in five videos on AI Skills Navigator, so you can start to build the Frontier Mindset.</p>
+    <div class="feature">
+      <div class="cover">
+        <div class="ph" role="img" aria-label="Playlist cover: Frontier Mindset video series"><strong>ASSET-02</strong>Playlist cover art (same image as the AI Skills Navigator card)</div>
+        <span class="badge"><i aria-hidden="true"><b style="background:#f25022"></b><b style="background:#7fba00"></b><b style="background:#00a4ef"></b><b style="background:#ffb900"></b></i>Created by Microsoft</span>
       </div>
-      <a class="btn p tbc" href="#start">Watch the full series</a>
-    </div>
-    <div class="mindsets">
-      <article class="mindset">
-        <div class="ph" role="img" aria-label="Chapter thumbnail placeholder"><strong>ASSET-02</strong>Chapter 1 thumbnail</div>
-        <div class="chap">Chapter 1 · ~5 min</div>
-        <h3>Adapt</h3>
-        <blockquote>"I'm not fixed. I can learn and shape how I respond to change."</blockquote>
-        <p class="look"><b>What it looks like:</b> Tries a new approach on a bounded task, asks for feedback, adjusts.</p>
-        <a class="textlink" href="#start">Watch chapter →</a>
-      </article>
-      <article class="mindset">
-        <div class="ph" role="img" aria-label="Chapter thumbnail placeholder"><strong>ASSET-03</strong>Chapter 2 thumbnail</div>
-        <div class="chap">Chapter 2 · ~5 min</div>
-        <h3>Discern</h3>
-        <blockquote>"Fluency isn't truth. I question, weigh it and stay accountable."</blockquote>
-        <p class="look"><b>What it looks like:</b> Checks key claims, flags uncertainty, knows when not to use AI.</p>
-        <a class="textlink" href="#start">Watch chapter →</a>
-      </article>
-      <article class="mindset">
-        <div class="ph" role="img" aria-label="Chapter thumbnail placeholder"><strong>ASSET-04</strong>Chapter 3 thumbnail</div>
-        <div class="chap">Chapter 3 · ~5 min</div>
-        <h3>Create</h3>
-        <blockquote>"I can help shape what comes next."</blockquote>
-        <p class="look"><b>What it looks like:</b> Reframes a problem, prototypes a new workflow, tests and revises.</p>
-        <a class="textlink" href="#start">Watch chapter →</a>
-      </article>
-      <article class="mindset">
-        <div class="ph" role="img" aria-label="Chapter thumbnail placeholder"><strong>ASSET-05</strong>Chapter 4 thumbnail</div>
-        <div class="chap">Chapter 4 · ~5 min</div>
-        <h3>[Lead / Coach]</h3>
-        <blockquote>"My effectiveness includes what others become able to do."</blockquote>
-        <p class="look"><b>What it looks like:</b> Asks before prescribing, gives specific feedback, removes barriers.</p>
-        <a class="textlink" href="#start">Watch chapter →</a>
-      </article>
+      <div>
+        <span class="meta">&#9776; Playlist &middot; 5 videos &middot; [~43 min] &middot; Beginner</span>
+        <h3>Frontier Mindset</h3>
+        <ul class="qs" aria-label="In this playlist">
+          <li><b>Start</b><span>Let's reset the conversation</span></li>
+          <li><b>Adapt</b><span>"Am I too far behind?"</span></li>
+          <li><b>Discern</b><span>"If AI does the thinking, will mine fade?"</span></li>
+          <li><b>Create</b><span>"If I use it well, am I training it to replace me?"</span></li>
+          <li><b>Coach</b><span>From me to we: building it together</span></li>
+        </ul>
+        <p class="lead-note"><b>Lead a team?</b> Adapt, Discern and Create each include a section for you, and Coach is about building it together.</p>
+        <a class="btn p tbc" href="#asn-playlist">Start the playlist</a>
+        <p class="signin">[Sign-in line to confirm with the AI Skills Navigator team]</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 5 PATHS -->
-<section id="paths" class="white band" aria-labelledby="paths-h">
-  <div class="wrap">
-    <h2 id="paths-h" class="h2">Where are you starting from?</h2>
-    <div class="chooser" role="list">
-      <a role="listitem" class="on" href="#paths">I lead people or an organization</a>
-      <a role="listitem" href="#paths-pro">I want to change how I work</a>
-    </div>
-    <div class="paths">
-      <article class="card lead">
-        <div class="who">I lead people or an organization <span class="feature-tag">For leaders</span></div>
-        <h3>Develop people <em>and</em> change the conditions around them.</h3>
-        <p>What would your people need to do differently, and what would you need to change, for AI to create value beyond saving time?</p>
-        <div class="try">
-          <h4>Inside the leader one-pager</h4>
-          <ul class="moves">
-            <li><span>1</span>[Move 1 from the one-pager]</li>
-            <li><span>2</span>[Move 2 from the one-pager]</li>
-            <li><span>3</span>[Move 3 from the one-pager]</li>
-          </ul>
-          <p style="font-size:14px;color:var(--muted);margin-block-start:10px">Plus first steps for your next 30, 60 and 90 days.</p>
-        </div>
-        <div class="try">
-          <h4>Try this</h4>
-          <p style="font-size:14.5px">Choose one workflow. Identify where AI can contribute and where human judgment must stay accountable. Then run one useful experiment.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn p tbc" href="#start">Get the leader one-pager</a>
-          <a class="btn tbc" href="#series">Share the series with your team</a>
-        </div>
-      </article>
-      <article id="paths-pro" class="card">
-        <div class="who">I want to change how I work</div>
-        <h3>Build it through practice, one task at a time.</h3>
-        <p>You don't have to absorb every change at once. The Frontier Mindset grows the way any capability does: try something, get feedback, adjust.</p>
-        <div class="try">
-          <h4>Try this</h4>
-          <p style="font-size:14.5px">Pick one bounded task. Try an unfamiliar approach, check the claims that matter, ask for feedback, and adjust.</p>
-        </div>
-        <div class="cta-row">
-          <a class="btn p tbc" href="#series">Start the series</a>
-          <a class="btn" href="#mindset">Explore the mindsets</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 6 GET STARTED -->
+<!-- 4 STARTER KIT: the skill -->
 <section id="start" class="warm band" aria-labelledby="start-h">
   <div class="wrap">
-    <div class="eyebrow">The Human Edge Starter Kit</div>
-    <h2 id="start-h" class="h2" style="margin-block-start:8px">Start with one thing</h2>
-    <p class="lede">Videos, skill files and guides you can use today. Wherever you're starting, there's a next step.</p>
-    <div class="offers">
-      <article class="card offer">
-        <div class="top"><span class="eyebrow">Watch</span><span class="status">Available at launch</span></div>
-        <h3>The video series</h3>
-        <p>Short chapters on each mindset, under 30 minutes in all, on AI Skills Navigator. For leaders and the people they lead.</p>
-        <div class="spacer"></div>
-        <a class="btn tbc" href="#series">Start the series</a>
-      </article>
-      <article class="card offer">
-        <div class="top"><span class="eyebrow">Practice</span><span class="status">Available at launch</span></div>
-        <h3>Skill files</h3>
-        <p>Ready-to-use skill files for Microsoft 365 Copilot that turn each mindset into a practice you can run on your own work. [Format and host to confirm]</p>
-        <div class="spacer"></div>
-        <a class="btn tbc" href="#start">Get the skill files</a>
-      </article>
-      <article class="card offer">
-        <div class="top"><span class="eyebrow">Lead</span><span class="status">Available at launch</span></div>
-        <h3>Leader one-pager</h3>
-        <p>A short, practical guide drawn from what we're learning at Microsoft: the moves that matter most, with first steps for your next 30, 60 and 90 days.</p>
-        <div class="spacer"></div>
-        <a class="btn tbc" href="#start">Get the one-pager</a>
-      </article>
-      <article class="card offer">
-        <div class="top"><span class="eyebrow">Ask</span><span class="status">Questions open at launch</span></div>
-        <h3>Ask Aneesh anything</h3>
-        <p>A live AMA with Aneesh Raman in late January. Send your question now about AI, work and the human side of change. The replay stays here afterward.</p>
-        <div class="spacer"></div>
-        <a class="btn tbc" href="#ama">Submit your question</a>
-      </article>
-    </div>
-
-    <div class="eyebrow sublabel">Coming next</div>
-    <div class="next">
-      <article class="card">
-        <div class="top" style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Bring it in</span><span class="status soon">In development</span></div>
-        <h3>Bring the Human Edge to your organization</h3>
-        <p>Leader sessions and team workshops are being designed now and tested at Microsoft first. Tell us you're interested and we'll be in touch as they open.</p>
-        <div class="cta-row"><a class="btn tbc" href="#connect">Register interest</a></div>
-      </article>
-      <article class="card">
-        <div class="top" style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">What we're exploring</span><span class="status soon">In development</span></div>
-        <h3>Where we go next</h3>
-        <p>Topics we're exploring for future practices and offerings. [Topic list to confirm]</p>
-        <div class="tags"><span>Attention and focus</span><span>Metacognition</span><span>Manager practice</span><span>AI coaching</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 7 AMA -->
-<section id="ama" class="lav band" aria-labelledby="ama-h">
-  <div class="wrap">
-    <div class="premiere">
-      <div class="art" role="img" aria-label="AMA key art on the wide glass art"><div class="panel"><div class="eyebrow">Live AMA</div><b>Ask Aneesh anything</b></div><span class="note">ASSET-06 · live embed on the day, then the replay</span></div>
+    <div class="eyebrow">Keep going &middot; Starter kit</div>
+    <h2 id="start-h" class="h2" style="margin-block-start:8px">Put it into practice</h2>
+    <p class="lede">Watching is the start. Next, bring it to your own work, this week.</p>
+    <div class="feature flip" id="kit-skills">
       <div>
-        <span class="datepill">Live AMA · [Date, late January] · [Platform]</span>
-        <h2 id="ama-h">Ask Aneesh anything</h2>
-        <p>Aneesh Raman, [Microsoft title to confirm], answers your questions live: about AI and your work, what leaders can do, and what Microsoft is learning. Send yours now, and we'll answer as many as we can.</p>
-        <form class="field" style="margin-block-start:18px" onsubmit="return false">
-          <label for="q">Your question</label>
-          <div class="row"><input id="q" type="text" placeholder="What would you ask about AI and the future of work?"><button type="submit">Submit</button></div>
-          <p class="consent">[Moderation and privacy line per template]</p>
-        </form>
-        <div class="cta-row"><a class="btn tbc" href="#ama">Add to calendar</a></div>
+        <h3 style="margin-block-start:0">A Copilot skill for your real work</h3>
+        <p>A ready-to-use skill for Microsoft 365 Copilot. It walks you through your own tasks and helps you decide what to hand to AI, and what to keep.</p>
+        <ol class="howto">
+          <li><span><b>Get the skill.</b> [Short link to the file at launch; host to confirm]</span></li>
+          <li><span><b>Add it to Copilot.</b> Drag it into a chat, or import it into Copilot Cowork.</span></li>
+          <li><span><b>Pick your goal.</b> Improve how you work, or help your team work differently. The skill guides you from there.</span></li>
+        </ol>
+        <p class="signin" style="margin-block:-6px 18px"><b>What you'll need:</b> Microsoft 365 Copilot. [Requirements and a no-Copilot fallback to confirm]</p>
+        <a class="btn p tbc" href="#get-skill">Get the skill</a>
+      </div>
+      <div class="cover">
+        <div class="ph" role="img" aria-label="Skill in Copilot: screen capture placeholder"><strong>ASSET-15</strong>Screen capture or short loop of the skill running in Copilot</div>
       </div>
     </div>
-    <div class="media">
-      <div><div class="ph" role="img" aria-label="Short clip placeholder"><strong>ASSET-08</strong>Short clip</div><span class="label">[Clip title]</span></div>
-      <div><div class="ph" role="img" aria-label="Short clip placeholder"><strong>ASSET-09</strong>Short clip</div><span class="label">[Clip title]</span></div>
-      <div><div class="ph" role="img" aria-label="Article image placeholder"><strong>ASSET-10</strong>Article image</div><a class="label" href="#ama">[January thought-leadership title, World Economic Forum week]</a></div>
-    </div>
   </div>
 </section>
 
-<!-- 8 MICROSOFT + CONNECT -->
-<section id="connect" class="warm band" aria-labelledby="ms-h">
+<!-- 6 MICROSOFT + STAY CONNECTED -->
+<section id="connect" class="lav band" aria-labelledby="ms-h">
   <div class="wrap">
     <div class="closing">
       <div>
         <h2 id="ms-h" class="h2">How Microsoft is doing this</h2>
         <p class="lede">We're customer zero. Microsoft is working through the same changes as the organizations we serve, and we test these practices on ourselves first. This is a working framework: we'll share what we learn and refine it as the evidence grows.</p>
       </div>
-      <div class="card connect">
-        <h3>Stay connected</h3>
-        <p>New practices, events and ways to take part.</p>
-        <form class="field" onsubmit="return false">
-          <label for="email">Email address</label>
-          <div class="row"><input id="email" type="email" placeholder="you@example.com" autocomplete="email"><button type="submit">Notify me</button></div>
-          <p class="consent">[Consent and privacy line per template]</p>
-        </form>
-        <div class="cta-row"><a class="btn tbc" href="#connect">Bring the Human Edge to your organization</a></div>
-      </div>
-    </div>
-    <div style="margin-block-start:56px">
-      <div class="eyebrow">What we're seeing at Microsoft</div>
-      <h3 style="font-size:22px;margin-block:8px 6px">From anxiety to creation</h3>
-      <p style="max-inline-size:600px;font-size:15px">It isn't a ladder. People move back and forth, but the direction of travel is clear.</p>
-      <div class="journey">
-        <div class="stop"><i></i><h4>Anxiety</h4><p>where much of the AI-and-work conversation starts</p></div>
-        <div class="stop"><i></i><h4>Adaptation</h4><p>adaptation, not simply adoption</p></div>
-        <div class="stop"><i></i><h4>Agency</h4><p>people see they have more choice than they think</p></div>
-        <div class="stop"><i></i><h4>Aspiration</h4><p>people raise their ambition for their work and career</p></div>
-        <div class="stop"><i></i><h4>Creation</h4><p>people create new work</p></div>
+      <div class="card connect" id="connect-form">
+        <div class="eyebrow">Stay connected</div>
+        <h3 style="margin-block:8px 10px">Build the Frontier Mindset across your organization</h3>
+        <p>This isn't only up to individuals. Leaders develop people <em>and</em> change the workflows and conditions around them. Leader sessions and team workshops are being designed now. Tell us you're interested and we'll be in touch as they open.</p>
+        <div class="formlink"><a class="btn p tbc" href="#connect-form">Register interest</a></div>
+        <p class="formnote">[Opens a Microsoft Form in a new tab. Form URL to come.]</p>
       </div>
     </div>
   </div>
@@ -589,7 +499,19 @@ footer{background:var(--warmgray);color:var(--darkgray);font-size:12.5px;padding
 </main>
 
 <footer><div class="wrap">[Standard Microsoft footer: privacy, terms, trademarks, Global Skilling links per template default]</div></footer>
-<div class="review"><div class="wrap"><b>Preview v8 · December 18, 2026 · Microsoft events header · Template hero with the intro video · Glass art as a companion to the Frontier Mindset section.</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet. Built to wireframe v8.</div></div>
+<div class="review"><div class="wrap"><b>Preview v9.3 &middot; December 28, 2026.</b> [Bracketed] text is placeholder. A dashed outline marks a link whose destination isn't confirmed yet.</div></div>
+<section class="changes" aria-labelledby="chg-h"><div class="wrap"><h2 id="chg-h">What changed from v8 (review note, not part of the page)</h2><ul>
+<li><b>Removed</b> "The moment we're in", "Where are you starting from?" and "From anxiety to creation".</li>
+<li><b>Removed</b> the AMA, the leader one-pager, the clips and article row, and all status flags.</li>
+<li><b>Video series</b> is one block linking to the AI Skills Navigator playlist, with a text list of the five videos. No per-video cards or links.</li>
+<li><b>Copilot skill</b> has its own block. Its three steps are the only numbered set on the page.</li>
+<li><b>Leaders</b> now appear in the definition, the playlist block, the skill's goals and the closing card.</li>
+<li><b>Closing section</b> has one card and one Register interest button, which opens a Microsoft Form. No embedded forms, no chatbot.</li>
+<li><b>Hero</b> buttons go to the video series section and the Starter Kit. The headline is new, and black.</li>
+<li><b>Names:</b> the Human Edge is the campaign and page name. Frontier Mindset is the idea and the playlist title.</li>
+<li><b>Not final:</b> the Frontier Mindset definition (team workshop January 11) and the Register interest button (team decision January 7).</li>
+<li><b>One label per destination</b> for every link, tabs and banner included. #asn-playlist, #get-skill and #connect-form become real URLs.</li>
+</ul></div></section>
 
 </body>
 </html>
